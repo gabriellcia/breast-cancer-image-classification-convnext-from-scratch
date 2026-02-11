@@ -15,3 +15,28 @@ Because of storage limitations, the datasets are hosted externally and must be d
 After accessing the data, place them inside a directory such as data/ or adjust the file paths in the notebook accordingly.
 
 This project serves as a foundational baseline implementation, useful for educational purposes and for systematic comparison with transfer learning approaches.
+
+# 🧠 Implementation Overview
+
+The notebook includes:
+
+1. Data Preparation
+
+- Loading image files from Google Drive
+- Preprocessing such as resizing and normalization
+- Data augmentation for better generalization
+
+2. Model Setup
+
+- Building a ConvNeXt architecture
+- Initializing model parameters from scratch (no pretrained weights)
+- Configuring the final classification head for binary or multiclass prediction
+
+3. Training and Evaluation
+
+- Training the model end-to-end using supervised learning
+- Monitoring training and validation loss
+- Tracking accuracy across epochs
+- Calculating classification performance metrics
+
+This project is intended to be a simple and reproducible baseline implementation, suitable for learning and preliminary research, and for comparison with transfer learning settings.
